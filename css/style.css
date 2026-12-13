@@ -326,8 +326,6 @@ h1 {
   }
 
   .titulo {
-
-  
     font-size: 2.5rem;
     text-align: center;
     margin-bottom: 30px;
@@ -336,11 +334,13 @@ h1 {
   }
 
   .sobre-caixa {
-    padding: 2rem;
-    max-width: 400px;
-    border-radius: 16px;
-    border: 1px solid var(--vidro);
     background: var(--vidro);
+    padding: 25px;
+    margin: 50px;
+    border-radius: 15px;
+    margin-bottom: 20px;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
   }
 
   .sobre-caixa:hover {
