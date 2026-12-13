@@ -115,17 +115,18 @@ h1 {
 }
 
 .sobre-caixa {
-  padding: 2rem;
+  padding: 25px;
   max-width: 800px;
-  margin: 0 auto;
+  margin: 50px auto;
   border-radius: 16px;
   border: 1px solid var(--vidro);
   background: rgba(255, 255, 255, 0.05);
+  transition: 0.3s;
 }
 
 .sobre-paragrafo {
   text-align: center;
-  font-size: 1.2rem;
+  font-size: 20px;
   line-height: 1.8;
 }
 
@@ -140,7 +141,7 @@ h1 {
 .experiencia-caixa {
   background: var(--vidro);
   padding: 25px;
-  margin: 50px;
+  margin: 50px auto;
   border-radius: 15px;
   margin-bottom: 20px;
   transition: 0.3s;
@@ -225,6 +226,7 @@ h1 {
   width: auto;
   background: transparent;
   padding: 0;
+  transition: 0.2s;
  }
 
   .btn-expandir {
@@ -237,6 +239,7 @@ h1 {
     font-size: 2rem;
     color: var(--claro);
     cursor: pointer;
+    transition: 0.2s;
   }
 
 
@@ -267,7 +270,7 @@ h1 {
   }
 
   .menu-link {
-    padding: 12px 0px;
+    padding: 12px 15px;
 
   }
 
