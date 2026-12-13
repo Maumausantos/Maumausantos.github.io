@@ -365,13 +365,16 @@ h1 {
   }
 
   .experiencia-caixa {
-    background: var(--vidro);
-    padding: 25px;
-    margin: 50px;
+   background: var(--vidro);
+    width: 90%;
+    padding: 30px;
+    margin: 50px auto;
     border-radius: 15px;
     margin-bottom: 20px;
     transition: 0.3s;
     box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+    text-align: center;
+    max-width: 800px;
   }
 
   .experiencia-caixa:hover {
